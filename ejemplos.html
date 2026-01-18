@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplos de Accesibilidad</title>
+
+  <!-- ✅ Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ✅ Tu CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ✅ Skip link -->
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- ✅ Header -->
+  <header class="bg-light border-bottom py-4">
+  <div class="container">
+    <h1 class="display-6 fw-bold mb-1">Accesibilidad Web: Diseño para Todos</h1>
+    <p class="text-muted mb-0">Sitio web informativo sobre accesibilidad digital y buenas prácticas.</p>
+  </div>
+</header>
+
+  <!-- ✅ Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Menú principal">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html" target="_blank">Accesibilidad Web</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-controls="menu" aria-expanded="false" aria-label="Mostrar u ocultar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html" target="_blank">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="accesibilidad.html" target="_blank">¿Qué es la accesibilidad?</a></li>
+          <li class="nav-item"><a class="nav-link" href="buenas-practicas.html" target="_blank">Buenas prácticas</a></li>
+
+          <!-- ✅ Página activa -->
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="ejemplos.html" target="_blank">
+              Ejemplos e imágenes
+            </a>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="sugerencias.html" target="_blank">Enviar sugerencias</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ✅ Main -->
+  <main class="container py-4" id="contenido">
+    <h2 class="h3 fw-bold mb-3">Ejemplos de Accesibilidad Web</h2> 
+<p>Aquí encontrarás ejemplos reales que ayudan a mejorar la accesibilidad de un sitio web.</p>
+
+    <!-- ✅ Intro -->
+    <section class="mb-4">
+      <h2 class="h3 fw-bold">Ejemplos prácticos</h2>
+      <p>Estos ejemplos muestran cómo pequeños cambios mejoran la accesibilidad.</p>
+
+      <div class="alert alert-info" role="alert">
+        Consejo: un sitio accesible permite navegar sin mouse, comprender el contenido sin depender de imágenes y leer con comodidad usando tamaños de letra adecuados.
+      </div>
+    </section>
+
+    <!-- ✅ Carousel (Slider) Bootstrap -->
+    <section class="mb-5">
+      <h2 class="h4 fw-bold">Galería (Carousel)</h2>
+      <p>A continuación se muestran ejemplos visuales de accesibilidad web.</p>
+
+      <div id="carouselEjemplos" class="carousel slide" data-bs-ride="carousel" aria-label="Galería de ejemplos">
+
+        <!-- ✅ Indicadores -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselEjemplos" data-bs-slide-to="0" class="active"
+            aria-current="true" aria-label="Imagen 1"></button>
+
+          <button type="button" data-bs-target="#carouselEjemplos" data-bs-slide-to="1"
+            aria-label="Imagen 2"></button>
+
+          <button type="button" data-bs-target="#carouselEjemplos" data-bs-slide-to="2"
+            aria-label="Imagen 3"></button>
+        </div>
+
+        <!-- ✅ Slides -->
+        <div class="carousel-inner rounded shadow-sm">
+
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <img src="img/contraste.jpg" class="d-block w-100" alt="Ejemplo de contraste adecuado en accesibilidad">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+              <h3 class="h5">Buen contraste</h3>
+              <p>Texto visible y fácil de leer.</p>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <img src="img/letra-grande.jpg" class="d-block w-100" alt="Ejemplo de letra grande para mejorar lectura">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+              <h3 class="h5">Letra legible</h3>
+              <p>Tamaño adecuado para baja visión.</p>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <img src="img/teclado.jpg" class="d-block w-100" alt="Ejemplo de navegación por teclado">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+              <h3 class="h5">Navegación con teclado</h3>
+              <p>Acceso mediante TAB y teclas.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ✅ Flecha anterior -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselEjemplos" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+
+        <!-- ✅ Flecha siguiente -->
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselEjemplos" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+
+      </div>
+    </section>
+
+    <!-- ✅ GRID + CARDS (Responsive) -->
+    <section>
+      <h2 class="h4 fw-bold mb-3">Ejemplos con tarjetas</h2>
+
+      <div class="row g-4">
+
+        <!-- ✅ Card 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/contraste.jpg" class="card-img-top" alt="Ejemplo de imagen con buen contraste para accesibilidad">
+            <div class="card-body">
+              <h3 class="h5 card-title">Ejemplo 1: Texto alternativo (alt)</h3>
+              <p class="card-text">
+                El atributo <strong>alt</strong> permite describir una imagen para personas que no pueden verla.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ✅ Card 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/letra-grande.jpg" class="card-img-top" alt="Ejemplo de texto con letra grande">
+            <div class="card-body">
+              <h3 class="h5 card-title">Ejemplo 2: Tamaño adecuado de letra</h3>
+              <p class="card-text">
+                Un buen tamaño de letra mejora la lectura especialmente para personas con baja visión.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ✅ Card 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/teclado.jpg" class="card-img-top" alt="Teclas de un teclado que representan navegación accesible">
+            <div class="card-body">
+              <h3 class="h5 card-title">Ejemplo 3: Navegación por teclado</h3>
+              <p class="card-text">
+                Un sitio accesible permite moverse por todo el contenido usando la tecla TAB del teclado.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ✅ Botones de navegación -->
+    <section class="mt-4 d-flex gap-2">
+      <a href="buenas-practicas.html" class="btn btn-outline-dark" target="_blank">← Volver</a>
+      <a href="sugerencias.html" class="btn btn-dark" target="_blank">Ir a Sugerencias →</a>
+    </section>
+
+  </main>
+
+  <!-- ✅ Footer -->
+  <footer class="bg-dark text-white py-4 mt-4">
+    <div class="container text-center">
+      <p class="mb-0">© 2025 - Sitio web creado por Andres Nixon Cordova Romero</p>
+    </div>
+  </footer>
+
+  <!-- ✅ Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

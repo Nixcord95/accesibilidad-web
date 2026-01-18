@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buenas prácticas de accesibilidad</title>
+
+  <!-- ✅ Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ✅ Tu CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ✅ Skip link -->
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- ✅ Header -->
+  <header class="bg-light border-bottom py-4">
+  <div class="container">
+    <h1 class="display-6 fw-bold mb-1">Accesibilidad Web: Diseño para Todos</h1>
+    <p class="text-muted mb-0">Sitio web informativo sobre accesibilidad digital y buenas prácticas.</p>
+  </div>
+</header>
+
+  <!-- ✅ Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Menú principal">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html" target="_blank">Accesibilidad Web</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-controls="menu" aria-expanded="false" aria-label="Mostrar u ocultar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html" target="_blank">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="accesibilidad.html" target="_blank">¿Qué es la accesibilidad?</a></li>
+
+          <!-- ✅ Página activa -->
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="buenas-practicas.html" target="_blank">
+              Buenas prácticas
+            </a>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="ejemplos.html" target="_blank">Ejemplos e imágenes</a></li>
+          <li class="nav-item"><a class="nav-link" href="sugerencias.html" target="_blank">Enviar sugerencias</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ✅ Main -->
+  <main class="container py-4" id="contenido">
+    <h2 class="h3 fw-bold mb-3">Buenas prácticas de accesibilidad web</h2>
+<p>Guía sencilla para mejorar la accesibilidad en un sitio web.</p>
+
+    <!-- ✅ Intro -->
+    <section class="mb-4">
+      <h2 class="h3 fw-bold">Ideas principales</h2>
+      <p>Estas son algunas prácticas recomendadas para mejorar la accesibilidad en la web:</p>
+
+      <!-- ✅ Componente Bootstrap: List Group -->
+      <ul class="list-group">
+
+        <li class="list-group-item">
+          ✅ Usar textos alternativos (<strong>alt</strong>) en todas las imágenes.
+        </li>
+
+        <li class="list-group-item">
+          ✅ Mantener un <strong>buen contraste</strong> entre texto y fondo.
+        </li>
+
+        <li class="list-group-item">
+          ✅ Permitir la <strong>navegación por teclado</strong> (sin necesidad del mouse).
+        </li>
+
+        <li class="list-group-item">
+          ✅ Organizar el contenido usando etiquetas semánticas (header, nav, main, section).
+        </li>
+
+        <li class="list-group-item">
+          ✅ Usar tamaños de letra legibles y evitar textos muy pequeños.
+        </li>
+
+        <li class="list-group-item">
+          ✅ Evitar animaciones rápidas que puedan causar molestias.
+        </li>
+
+        <li class="list-group-item">
+          ✅ Asegurar que los enlaces tengan descripciones claras.
+        </li>
+
+      </ul>
+    </section>
+
+    <!-- ✅ Ejemplo con Card -->
+    <section class="mt-4">
+      <h2 class="h3 fw-bold">Ejemplo de buena práctica</h2>
+      <p>A continuación se muestra un ejemplo de buen contraste en accesibilidad:</p>
+
+      <!-- ✅ Componente Bootstrap: Card -->
+      <div class="card shadow-sm">
+        <div class="card-body text-center">
+          <img src="img/contraste.jpg"
+            class="img-fluid rounded"
+            alt="Ejemplo de buen contraste en accesibilidad"
+            style="max-width: 520px;">
+        </div>
+      </div>
+    </section>
+
+    <!-- ✅ Botones de navegación -->
+    <section class="mt-4 d-flex gap-2">
+      <a href="accesibilidad.html" class="btn btn-outline-dark" target="_blank">← Volver</a>
+      <a href="ejemplos.html" class="btn btn-dark" target="_blank">Ir a Ejemplos →</a>
+    </section>
+
+  </main>
+
+  <!-- ✅ Footer -->
+  <footer class="bg-dark text-white py-4 mt-4">
+    <div class="container text-center">
+      <p class="mb-0">© 2025 - Sitio web creado por Andres Nixon Cordova Romero</p>
+    </div>
+  </footer>
+
+  <!-- ✅ Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
